@@ -708,17 +708,10 @@ class ParseObject extends ParseBase implements ParseCloneable {
   }
 
   /// Can be used to create custom queries
-<<<<<<< HEAD
   Future<ParseResponse> query<T extends ParseObject>(String query,
       {ProgressCallback? progressCallback}) async {
     final String hash = (this.parseClassName + query.replaceAll(' ', '')).hashCode.toString();
 
-=======
-  Future<ParseResponse> query<T extends ParseObject>(
-    String query, {
-    ProgressCallback? progressCallback,
-  }) async {
->>>>>>> flutter-10.7.0
     try {
       final Uri url = getSanitisedUri(_client, _path, query: query);
       final ParseNetworkResponse result = await _client.get(
