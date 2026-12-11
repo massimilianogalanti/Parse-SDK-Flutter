@@ -29,7 +29,7 @@ dependencies:
     git:
       url: https://github.com/massimilianogalanti/Parse-SDK-Flutter.git
       path: packages/dart
-      ref: 0db956fc9c5ac8098ffd131a94261f245ef39899
+      ref: 01e9337d46b15daee1336566d8133c6842fa85c2
   #parse_server_sdk: ^6.4.0
   # Uncomment for local testing
   #parse_server_sdk:
