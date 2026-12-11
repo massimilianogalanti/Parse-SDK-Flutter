@@ -1,6 +1,6 @@
 name: parse_server_sdk_flutter
 description: The Flutter SDK to connect to Parse Server. Build your apps faster with Parse Platform, the complete application stack.
-version: 9.0.0-offline
+version: 10.7.0-offline
 homepage: https://parseplatform.org
 repository: https://github.com/parse-community/Parse-SDK-Flutter
 issue_tracker: https://github.com/parse-community/Parse-SDK-Flutter/issues
@@ -18,8 +18,8 @@ topics:
   - backend
 
 environment:
-  sdk: ">=3.2.6 <4.0.0"
-  flutter: ">=3.16.9"
+  sdk: ">=3.10.0 <4.0.0"
+  flutter: ">=3.38.0"
 
 dependencies:
   flutter:
@@ -36,23 +36,24 @@ dependencies:
   #   path: ../dart
 
   # Networking
-  connectivity_plus: ^6.0.3
+  connectivity_plus: ^7.0.0
 
   #Database
   shared_preferences: ^2.2.3
-  sembast: ^3.6.0
-  sembast_web: ^2.2.0
+  sembast: ^3.7.4
+  sembast_web: ^2.4.0
 
   # Utils
   path_provider: ^2.1.4
-  package_info_plus: ^5.0.1
+  package_info_plus: ">=5.0.1 <10.0.0"
   path: ^1.8.3
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
 
-  flutter_lints: ^4.0.0
+  flutter_lints: ">=4.0.0 <7.0.0"
+  connectivity_plus_platform_interface: ^2.0.0
   path_provider_platform_interface: ^2.1.2
   plugin_platform_interface: ^2.1.8
 

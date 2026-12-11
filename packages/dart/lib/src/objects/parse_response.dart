@@ -3,9 +3,7 @@ part of flutter_parse_sdk;
 enum DataSource { NONE, LOCAL, REMOTE }
 
 class ParseResponse {
-  ParseResponse({
-    this.error,
-  });
+  ParseResponse({this.error});
 
   bool success = false;
   int statusCode = -1;
